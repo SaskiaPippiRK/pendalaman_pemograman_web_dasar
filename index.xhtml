@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="EN" lang="EN">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Reservation Hotel Room</title>
+    <link rel="stylesheet" href=".\css\style.css" type="text/css" media="screen" />
+  </head>
+  <body>
+    <h1>Reservation Hotel Room</h1>
+    <fieldset>
+        <legend>Personal Date</legend>
+        <ol>
+            <li>
+                <label for="name">Name</label><br/>
+                <input type="text" id="name" name="name"/>
+            </li>
+            <li>
+                <label for="gender">Gender</label><br/>
+                <input type="text" id="gender" name="gender"/>
+            </li>
+            <li>
+                <label for="email">Email Address</label><br/>
+                <input type="email" id="email" name="email"/>
+            </li>
+            <li>
+                <label for="telphone">Telp Number</label><br/>
+                <input type="number" id="telphone" name="telphone"/>
+            </li>
+        </ol>
+    </fieldset>
+
+    <fieldset>
+        <legend>Reservation Room form</legend>
+        <ol>
+            <li>
+                <label for="reservationname">Reservation Name</label><br/>
+                <input type="text" id="reservationname" name="reservationname"/>
+            </li>
+            <li>
+                <label for="bookingdate">Booking Date</label><br/>
+                <input type="date" id="bookingdate" name="bookingdate"/>
+            </li>
+            <li>
+                <label for="roomtype">Room Type</label><br/>
+                <select id="roomtype" name="roomtype">
+                    <option>Deluxe</option>
+                    <option>Exclusive</option>
+                    <option>VVVVVVVVVVV ip</option>
+                </select>
+            </li>
+            <li>
+                <label for="bedtype">Bed Type</label><br/>
+                <select id="bedtype" name="bedtype">
+                    <option>Single Bed</option>
+                    <option>King Size</option>
+                    <option>Queen Size</option>
+                    <option>Four Poster Bed</option>
+                </select>
+            </li>
+            <li>
+                <label for="bedtype">Bed Type</label><br/>
+                <input type="radio" id="breakfast" name="breakfast" value="withbreakfast"/> With Breakfast
+                <input type="radio" id="breakfast" name="breakfast" value="withoutbreakfast" /> Without Breakfast
+            </li>
+        </ol>
+    </fieldset>
+
+    <fieldset>
+        <legend>Payment</legend>
+        <ol>
+            <li>
+                <label for="checkindate">Check In Date</label><br/>
+                <input type="date" id="checkindate" name="checkindate"/>
+            </li>
+            <li>
+                <label for="checkoutdate">Check Out Date</label><br/>
+                <input type="date" id="checkoutdate" name="checkoutdate"/>
+            </li>
+            <li>
+                <label for="paymentmethod">Payment Method</label><br/>
+                <input type="text" id="paymentmethod" name="paymentmethod"/>
+            </li>
+        </ol>
+    </fieldset>
+    <input type="submit" id="simpan" name="simpan" value="submit"/>
+  </body>
+</html>
